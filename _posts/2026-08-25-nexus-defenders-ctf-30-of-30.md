@@ -1,7 +1,7 @@
 ---
 title: "Nexus Defenders Cyber Operations CTF — 30/30, Rank #3"
 date: 2026-08-25 10:00:00 +0300
-categories: [CTF Writeups]
+categories: [Walkthroughs]
 tags: [ctf, web, forensics, osint, pwn, crypto]
 ---
 

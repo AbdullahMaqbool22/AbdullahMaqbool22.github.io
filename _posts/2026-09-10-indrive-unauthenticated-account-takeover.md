@@ -1,8 +1,8 @@
 ---
 title: "Unauthenticated Account Takeover on cargo.indrive.com"
 date: 2026-09-10 10:00:00 +0300
-categories: [Bug Bounty]
-tags: [account-takeover, api-security, hackerone, otp]
+categories: [Writeups]
+tags: [account-takeover, api-security, hackerone, otp, bug-bounty]
 ---
 
 ## TL;DR
