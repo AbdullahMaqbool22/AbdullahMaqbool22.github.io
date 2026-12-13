@@ -20,6 +20,6 @@ I write about web application security, bug bounty findings, CVE research, and C
 
 - GitHub: [AbdullahMaqbool22](https://github.com/AbdullahMaqbool22)
 - LinkedIn: [abdullahmaqboolahmed](https://www.linkedin.com/in/abdullahmaqboolahmed/)
-- Twitter/X: [@AbdullahM228](https://twitter.com/AbdullahM228)
+- Twitter/X: [@AbdullahM228](https://twitter.com/trixycon)
 - TryHackMe: [trixycon](https://tryhackme.com/p/trixycon)
 - Links: [linktr.ee/abdullahmaqbool22](https://linktr.ee/abdullahmaqbool22)
