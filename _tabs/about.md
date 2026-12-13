@@ -33,19 +33,31 @@ I've delivered **60+ VAPT and security review engagements** — web, mobile (And
 
 ## Certifications
 
+**Red Team & Offensive**
+
 | Certification | Issuer |
 |---|---|
-| [CEH — Certified Ethical Hacker](https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/) | EC-Council |
 | [CRTA — Certified Red Team Analyst](https://cyberwarfare.live/product/red-team-analyst) | CyberWarFare Labs |
-| CRTOM | *(verify issuer — flagged below)* |
-| [CASP+ — CompTIA Advanced Security Practitioner](https://www.comptia.org/certifications/comptia-advanced-security-practitioner) | CompTIA |
-| CPPS | *(verify issuer — flagged below)* |
-| [CompTIA PenTest+](https://www.comptia.org/certifications/pentest) | CompTIA |
-| ISO/IEC 27001 Information Security Associate™ | *(verify issuer — flagged below)* |
-| ISO/IEC 20000 IT Service Management Associate™ | *(verify issuer — flagged below)* |
+| CRTOM — Certified Red Team Operations Management | Red Team Leaders |
+| CASP — Certified Application Security Professional | Red Team Leaders |
+| CMAPJ — Certified Mobile Android PenTest Junior | Red Team Leaders |
+| CTIGA — Certified Threat Intelligence & Governance Analyst | Red Team Leaders |
+| CompTIA PenTest+ (Credential ID `THM-IQVBITGTU8`) | TryHackMe |
+| CEH — Certified Ethical Hacker | EC-Council |
 
-> I couldn't confirm a verifiable issuer page for **CRTOM**, **CPPS**, and the two ISO "Associate™" certifications — if you have the certificate/badge links, send them over and I'll swap these in.
-{: .prompt-warning }
+**Defensive, GRC & Compliance**
+
+| Certification | Issuer |
+|---|---|
+| [CPPS — Certified Phishing Prevention Specialist](https://academy.hackandfix.com/courses-archive/certified-phishing-prevention-specialist/) | Hack & Fix |
+| [ISO/IEC 27001 Information Security Associate™](https://www.skillfront.com/) | SkillFront |
+| [ISO/IEC 20000 IT Service Management Associate™](https://www.skillfront.com/) | SkillFront |
+| VMDR — Vulnerability Management Detection and Response | Qualys |
+| CSAM — CyberSecurity Asset Management | Qualys |
+| PCI Compliance | Qualys |
+| SOC Analyst Learning Path | LetsDefend |
+| Malware Analysis Skill Path | LetsDefend |
+| CDSA — Certified Digital Safety Associate | National CERT – Pakistan |
 
 ## Achievements
 
