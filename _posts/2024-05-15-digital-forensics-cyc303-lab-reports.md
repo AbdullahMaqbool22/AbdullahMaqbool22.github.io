@@ -1,6 +1,6 @@
 ---
 title: "Digital Forensics Lab Coursework — Windows, Network, Memory, Mobile, and Velociraptor Threat Hunting"
-date: 2026-12-15 10:00:00 +0300
+date: 2024-05-15 10:00:00 +0300
 categories: [Articles]
 tags: [forensics, dfir, memory-forensics, network-forensics, mobile-forensics, velociraptor, autopsy]
 ---
